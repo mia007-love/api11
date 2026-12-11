@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mia007-love.github.io/api11/sitemap.xml
